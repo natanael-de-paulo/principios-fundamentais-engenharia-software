@@ -22,3 +22,18 @@ jobs:
         run: |
           javac -encoding UTF-8 Kwic.java KwicTestes.java
           java -Dfile.encoding=UTF-8 KwicTestes
+
+  verificar-modularidade:
+    name: Verificar PoC modularidade (Java 21)
+    runs-on: ubuntu-latest
+    steps:
+      - name: Obter código-fonte
+        uses: actions/checkout@v4
+      - name: Configurar Java 21
+        uses: actions/setup-java@v4
+        with:
+          distribution: temurin
+          java-version: '21'
+      - name: Compilar, testar e verificar dependências
+        working-directory: artigos/02-modularidade-coesao-acoplamento/poc-java
+        run: bash executar-testes.sh
