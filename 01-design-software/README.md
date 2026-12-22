@@ -16,7 +16,7 @@ O código compara duas organizações do indexador: uma estruturada pelas etapas
 Na raiz do repositório:
 
 ```bash
-cd artigos/01-design-software/poc-java
+cd 01-design-software/poc-java
 javac -encoding UTF-8 Kwic.java KwicTestes.java
 java -Dfile.encoding=UTF-8 KwicTestes
 ```

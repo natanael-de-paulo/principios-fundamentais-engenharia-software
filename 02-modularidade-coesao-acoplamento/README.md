@@ -16,7 +16,7 @@ O objetivo é investigar **quais decisões atravessam as fronteiras entre compon
 Na raiz do repositório:
 
 ```bash
-cd artigos/02-modularidade-coesao-acoplamento/poc-java
+cd 02-modularidade-coesao-acoplamento/poc-java
 bash executar-testes.sh
 ```
 

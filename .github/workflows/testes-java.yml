@@ -18,7 +18,7 @@ jobs:
           distribution: temurin
           java-version: '21'
       - name: Compilar e executar verificações
-        working-directory: artigos/01-design-software/poc-java
+        working-directory: 01-design-software/poc-java
         run: |
           javac -encoding UTF-8 Kwic.java KwicTestes.java
           java -Dfile.encoding=UTF-8 KwicTestes
@@ -35,5 +35,5 @@ jobs:
           distribution: temurin
           java-version: '21'
       - name: Compilar, testar e verificar dependências
-        working-directory: artigos/02-modularidade-coesao-acoplamento/poc-java
+        working-directory: 02-modularidade-coesao-acoplamento/poc-java
         run: bash executar-testes.sh
